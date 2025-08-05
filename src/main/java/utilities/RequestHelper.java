@@ -1,19 +1,19 @@
-package utils;
+package utilities;
 
 import io.restassured.RestAssured;
 import io.restassured.specification.RequestSpecification;
 
 
 public class RequestHelper {
-    public static RequestSpecification getDefaultRequestWithToken(String token) {
+    public static RequestSpecification getDefaultRequestWithToken(String token, String BASE_URL) {
         return RestAssured
                 .given()
                 .header("Accept", "application/json")
                 .header("Accept-Language", "en-US,en;q=0.9")
                 .header("Authorization", token)
                 .header("Connection", "keep-alive")
-                .header("Origin", "https://vngolf-portal.vnpaytest.vn")
-                .header("Referer", "https://vngolf-portal.vnpaytest.vn/")
+                .header("Origin", BASE_URL)
+                .header("Referer", BASE_URL)
                 .header("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64)");
     }
 

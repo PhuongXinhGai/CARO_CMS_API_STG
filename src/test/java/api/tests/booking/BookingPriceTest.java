@@ -3,12 +3,11 @@ import api.base.BaseApiTest;
 import com.google.gson.Gson;
 import io.restassured.path.json.JsonPath;
 import io.restassured.response.Response;
-import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
 import static org.testng.Assert.assertTrue;
 import java.util.List;  // 👈 để dùng List<>
 import java.util.stream.Collectors;
-import static utils.Constants.*;
+import static utilities.Constants.*;
 
 import static org.testng.Assert.assertNotNull;
 import static org.testng.Assert.assertFalse;
@@ -18,7 +17,7 @@ import java.util.Map;
 
 import models.booking_price.BookingPriceResponse;
 import models.booking_price.Booking;
-import utils.RequestHelper;
+import utilities.RequestHelper;
 
 import java.io.IOException;
 

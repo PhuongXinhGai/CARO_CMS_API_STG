@@ -6,8 +6,8 @@ import io.restassured.http.ContentType;
 import io.restassured.response.Response;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
-import utils.FileHelper;
-import static utils.Constants.*;
+import utilities.FileHelper;
+import static utilities.Constants.*;
 import java.io.IOException;
 
 import static org.testng.Assert.assertEquals;

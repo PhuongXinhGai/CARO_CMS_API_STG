@@ -3,8 +3,8 @@ package api.tests.booking;
 import api.base.BaseApiTest;
 import io.restassured.response.Response;
 import org.testng.annotations.Test;
-import utils.RequestHelper;
-import static utils.Constants.*;
+import utilities.RequestHelper;
+import static utilities.Constants.*;
 import java.io.IOException;
 
 import static org.testng.Assert.assertEquals;

@@ -4,12 +4,11 @@ import com.google.gson.Gson;
 import io.restassured.http.ContentType;
 import io.restassured.response.Response;
 import models.login.LoginResponse;
-import org.testng.annotations.Test;
-import utils.FileHelper;
+import utilities.FileHelper;
 
 import static org.testng.Assert.assertNotNull;
-import static utils.RequestHelper.getRequestNoAuth;
-import static utils.ConfigReader.get;
+import static utilities.RequestHelper.getRequestNoAuth;
+import static utilities.ConfigReader.get;
 import java.io.IOException;
 
 

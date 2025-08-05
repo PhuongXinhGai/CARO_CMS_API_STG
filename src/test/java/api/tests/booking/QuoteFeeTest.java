@@ -5,9 +5,9 @@ import io.restassured.http.ContentType;
 import io.restassured.response.Response;
 import io.restassured.path.json.JsonPath;
 import org.testng.annotations.Test;
-import utils.FileHelper;
-import utils.RequestHelper;
-import static utils.Constants.*;
+import utilities.FileHelper;
+import utilities.RequestHelper;
+import static utilities.Constants.*;
 import static org.testng.Assert.assertEquals;
 
 import java.io.IOException;
@@ -23,7 +23,7 @@ public class QuoteFeeTest extends BaseApiTest {
         String token = getToken();  // lấy token
         String body = FileHelper.readJsonFileAsString(jsonPath);  // đọc file body
 
-        return RequestHelper.getDefaultRequestWithToken(token)
+        return RequestHelper.getDefaultRequestWithToken(token, BASE_URL)
                 .contentType(ContentType.JSON)
                 .body(body)
                 .post(BASE_URL + QUOTE_FEE_ENDPOINT);

@@ -27,7 +27,7 @@ src
 │ └── java
 │ ├── models # DTO/POJO cho response
 │ ├── report # Cấu hình ExtentReport
-│ └── utils # Hàm xử lý chung (read file, token...)
+│ └── utilities # Hàm xử lý chung (read file, token...)
 ├── test
 │ └── java
 │ └── api
